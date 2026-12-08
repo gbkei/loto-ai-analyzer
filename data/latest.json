@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:30:06.491117+00:00",
+  "generatedAt": "2026-12-08T03:00:31.166637+00:00",
   "games": {
     "loto6": {
       "source": "https://takarakuji.rakuten.co.jp/backnumber/loto6/",
@@ -7,6 +7,18 @@
       "historySource": "https://loto6.thekyo.jp/data/loto6.csv",
       "historySourceName": "thekyo（非公式CSV）",
       "draws": [
+        {
+          "round": 2161,
+          "date": "2026-12-07",
+          "nums": [
+            3,
+            9,
+            13,
+            21,
+            40,
+            41
+          ]
+        },
         {
           "round": 2160,
           "date": "2026-12-03",
